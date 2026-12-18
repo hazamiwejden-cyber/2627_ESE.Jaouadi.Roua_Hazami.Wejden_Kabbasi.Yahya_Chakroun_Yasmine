@@ -1,2 +1,3 @@
-# 2627_ESE_Kabbassi.yahya_Chakroun.yasmeen_Hazami.wejden_Jaouadi.roua_
-TP Actionneur et automatique appliquée
+# TP actionneur et automatique appliquée - 3ème année ESE 
+
+Elaboré par : Roua Jaouadi, Wejden Hazami, Kabbasi Yahya, Yasmine Chakroun
